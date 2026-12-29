@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 204" width="1000" height="204" role="img" aria-labelledby="title desc">
+  <title id="title">Vlad Fedorovich</title>
+  <desc id="desc">A dark green network patch panel. Three mint and amber cables connect pairs of ports.</desc>
+  <rect width="1000" height="204" rx="12" fill="#112525"/>
+  <g fill="none" stroke="#294342" stroke-width="1">
+    <path d="M0 17h1000M0 185h1000"/>
+    <path d="M609 0v204M657 0v204M705 0v204M753 0v204M801 0v204M849 0v204M897 0v204M945 0v204M993 0v204M609 54h391M609 102h391M609 150h391" opacity=".62"/>
+  </g>
+  <g fill="#a2beb2">
+    <circle cx="15" cy="9" r="2"/><circle cx="985" cy="9" r="2"/>
+    <circle cx="15" cy="195" r="2"/><circle cx="985" cy="195" r="2"/>
+  </g>
+  <text x="42" y="91" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="59" font-weight="680" fill="#f0f6e9" letter-spacing="-2.6">Vlad Fedorovich</text>
+  <text x="45" y="132" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="30" fill="#b6cec0">systems / software</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#72928b" stroke-width="3" fill="#172e2d">
+      <rect x="636" y="34" width="48" height="136" rx="7"/><rect x="915" y="34" width="48" height="136" rx="7"/>
+    </g>
+    <g stroke="#72928b" stroke-width="2" fill="#0c1d1c">
+      <rect x="646" y="53" width="28" height="20" rx="3"/><rect x="646" y="92" width="28" height="20" rx="3"/><rect x="646" y="131" width="28" height="20" rx="3"/>
+      <rect x="925" y="53" width="28" height="20" rx="3"/><rect x="925" y="92" width="28" height="20" rx="3"/><rect x="925" y="131" width="28" height="20" rx="3"/>
+    </g>
+    <path d="M661 102h52c42 0 46 39 87 39h138" stroke="#648782" stroke-width="5"/>
+    <path d="M661 141h24c52 0 53-78 105-78h148" stroke="#e4b575" stroke-width="6"/>
+    <path d="M661 63h51c57 0 65 39 118 39h108" stroke="#112525" stroke-width="15"/>
+    <path d="M661 63h51c57 0 65 39 118 39h108" stroke="#8fdec2" stroke-width="6"/>
+  </g>
+</svg>
